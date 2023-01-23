@@ -3,15 +3,13 @@ Welcome to the Avoiding_Floating_Point wiki!
 
 Test Case
 
-Raspberry Pi Pico (RP2040 microcontroller) 125MHz CPU Core Frequency
+Raspberry Pi Pico (RP2040 microcontroller) 
+125MHz CPU Core Frequency
 
 Internal Temperature Sensor Reading
-Time Delta for 10000 calls of function = 60887uS, Time per function call = 6.088700uS 
 
-
-Test Bench 2 Running!
-
-Time Delta for 10000 calls of function = 28781uS, Time per function call = 2.878100uS 
+**FLOATING POINT **Time Delta for 10000 calls of function = 60887uS, Time per function call = 6.088700uS 
+**INTEGER **       Time Delta for 10000 calls of function = 28781uS, Time per function call = 2.878100uS 
 
 Going from 6.088uS to 2.878 = Significant improvement.
 In terms of CPU CLKs (80nS) this equates to...

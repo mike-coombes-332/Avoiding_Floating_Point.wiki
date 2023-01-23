@@ -1,7 +1,7 @@
 Welcome to the Avoiding_Floating_Point wiki!
 
 
-Test Case
+# Test Case
 
 Raspberry Pi Pico (RP2040 microcontroller) 
 125MHz CPU Core Frequency

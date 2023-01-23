@@ -8,8 +8,8 @@ Raspberry Pi Pico (RP2040 microcontroller)
 
 Internal Temperature Sensor Reading
 
-* 1. FLOATING POINT Time Delta for 10000 calls of function = 60887uS, Time per function call = 6.088700uS 
-* 1. INTEGER        Time Delta for 10000 calls of function = 28781uS, Time per function call = 2.878100uS 
+* FLOATING POINT Time Delta for 10000 calls of function = 60887uS, Time per function call = 6.088700uS 
+* INTEGER        Time Delta for 10000 calls of function = 28781uS, Time per function call = 2.878100uS 
 
 Going from 6.088uS to 2.878 = Significant improvement.
 
